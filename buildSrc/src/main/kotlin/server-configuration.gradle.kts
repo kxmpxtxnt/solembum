@@ -12,18 +12,18 @@ repositories {
 
 kotlin {
   sourceSets {
-    val ktorVersion = "3.6.0"
+    val ktorVersion = "3.6.3"
     val cryptographyVersion = "0.6.0"
-    val kotlinLoggingVersion = "8.0.4"
+    val kotlinLoggingVersion = "8.0.7"
     val koinVersion = "4.2.2"
 
     commonMain.dependencies {
       api(project(":nbt"))
       api(project(":protocol"))
 
-      api("org.jetbrains.kotlinx:kotlinx-datetime:0.8.0-0.6.x-compat")
+      api("org.jetbrains.kotlinx:kotlinx-datetime:0.9.0-0.6.x-compat")
       api("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0")
-      api("org.jetbrains.kotlinx:kotlinx-serialization-json:1.11.0")
+      api("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
 
       api("io.ktor:ktor-network:$ktorVersion")
       api("io.ktor:ktor-server-cio:$ktorVersion")
